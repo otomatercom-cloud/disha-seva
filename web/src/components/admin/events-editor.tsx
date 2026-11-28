@@ -4,7 +4,7 @@ import { useCallback, useEffect, useState } from "react";
 import { CopyLink } from "./copy-link";
 import { api, btnDanger, btnGhost, btnPrimary, errText, field, fileToB64 } from "./api";
 
-type Ev = { id: number; name: string; event_date: string; end_date: string; time_text: string; region: string; location: string; details: string; published: boolean; image: string; registration_open: boolean; capacity: number; registration_count: number };
+type Ev = { id: number; name: string; event_date: string; end_date: string; time_text: string; region: string; location: string; details: string; published: boolean; image: string; registration_open: boolean; capacity: number; registration_count: number; can_notify?: boolean; upcoming?: boolean; notified_on?: string; notified_count?: number; recipient_count?: number };
 const today = () => new Date().toISOString().slice(0, 10);
 
 function EventCard({ e, regions, reload, flash }: { e: Ev; regions: [string, string][]; reload: () => void; flash: (m: string, bad?: boolean) => void }) {
@@ -17,6 +17,16 @@ function EventCard({ e, regions, reload, flash }: { e: Ev; regions: [string, str
     const r = await api("events", { body: { id: e.id, ...body } });
     setBusy(false);
     if (r.ok) { flash(ok); reload(); } else flash(errText(r), true);
+  }
+  async function notify() {
+    const again = !!e.notified_on;
+    if (dirty) { flash("Save your changes first, then send the email.", true); return; }
+    const msg = `${again ? "Email AGAIN: " : ""}Send the event email for "${e.name}" to ${e.recipient_count ?? 0} approved member(s)${again ? ` (last sent ${e.notified_on} to ${e.notified_count})` : ""}?`;
+    if (!confirm(msg)) return;
+    setBusy(true);
+    const r = await api<{ sent: number }>("events", { body: { id: e.id, op: "notify", resend: again } });
+    setBusy(false);
+    if (r.ok) { flash(`Email sent to ${r.data.sent} member(s)`); reload(); } else flash(errText(r), true);
   }
   const lab = "text-xs font-semibold text-slate-600";
   return (
@@ -46,6 +56,10 @@ function EventCard({ e, regions, reload, flash }: { e: Ev; regions: [string, str
       </div>
       <div className="flex gap-2">
         <button className={btnPrimary} disabled={!dirty || busy} onClick={() => run({ op: "update", vals: { name: d.name, event_date: d.event_date, end_date: d.end_date, time_text: d.time_text, region: d.region, location: d.location, details: d.details, published: d.published, registration_open: d.registration_open, capacity: d.capacity } }, "Saved")}>{busy ? "Saving…" : "Save"}</button>
+        {e.id > 0 && e.can_notify && e.upcoming && (
+          <button className={btnGhost} disabled={busy} title={e.notified_on ? `Last sent ${e.notified_on} to ${e.notified_count}` : ""} onClick={notify}>
+            {e.notified_on ? "Email members again" : `Email members (${e.recipient_count ?? 0})`}</button>)}
+        {e.notified_on && <span className="self-center text-xs text-slate-500">Emailed {e.notified_on} · {e.notified_count} members</span>}
         <button className={btnDanger} disabled={busy} onClick={() => { if (confirm(`Delete "${e.name}"?`)) void run({ op: "delete" }, "Deleted"); }}>Delete</button>
       </div>
     </div>

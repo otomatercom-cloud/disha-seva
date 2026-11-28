@@ -60,13 +60,17 @@ class DishaSiteEvent(models.Model):
         if self.details:
             details = Markup("<p style='white-space:pre-line'>%s</p>") % self.details
         link = Markup("<p><a href='%s'>See all events on our website</a></p>") % site if site.startswith("http") else Markup("")
+        reg = Markup("")
+        if site.startswith("http") and "registration_open" in self._fields and self.registration_open:
+            reg = Markup("<p><a href='%s/events/%s' style='background:#b45309;color:#fff;padding:10px 18px;border-radius:99px;"
+                         "text-decoration:none;font-weight:bold'>Register for this event</a></p>") % (site.rstrip("/"), self.id)
         return Markup(
             "<div style='font-family:Arial,sans-serif;font-size:15px;color:#222;max-width:560px'>"
             "<p>Dear %s,</p><p>DISHA invites you to:</p>"
-            "<h2 style='color:#0c1b5e;margin:8px 0'>%s</h2><table>%s</table>%s%s"
+            "<h2 style='color:#0c1b5e;margin:8px 0'>%s</h2><table>%s</table>%s%s%s"
             "<p style='color:#777;font-size:12px;margin-top:24px'>You are receiving this because you are an approved "
             "DISHA member (%s). To stop these emails, write to %s.</p></div>"
-        ) % (name or _("member"), self.name, table, details, link, region, contact)
+        ) % (name or _("member"), self.name, table, details, reg, link, region, contact)
 
     def action_notify_members(self):
         user = self.env.user

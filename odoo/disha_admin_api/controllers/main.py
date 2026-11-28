@@ -272,7 +272,17 @@ class DishaAdminApi(http.Controller):
         return {"id": e.id, "name": e.name, "event_date": str(e.event_date), "end_date": str(e.end_date or ""),
                 "time_text": e.time_text or "", "region": e.region, "location": e.location or "",
                 "details": e.details or "", "published": e.published, "image": self._media("event", e, "image"),
-                "registration_open": e.registration_open, "capacity": e.capacity, "registration_count": e.registration_count}
+                "registration_open": e.registration_open, "capacity": e.capacity, "registration_count": e.registration_count,
+                **self._notify_info(e)}
+
+    def _notify_info(self, e):
+        """Email-notification state (only when the optional disha_event_notify module is installed)."""
+        if "notified_on" not in e._fields:
+            return {"can_notify": False}
+        from datetime import date
+        upcoming = bool(e.published and (e.end_date or e.event_date) >= date.today())
+        return {"can_notify": True, "notified_on": str(e.notified_on or "")[:16], "notified_count": e.notified_count,
+                "recipient_count": len(e._recipient_emails()) if upcoming else 0, "upcoming": upcoming}
 
     def _events(self, env, method, kw):
         Event = env["disha.site.event"]
@@ -299,6 +309,11 @@ class DishaAdminApi(http.Controller):
             rec.write(vals)
         elif op == "delete":
             rec.unlink()
+        elif op == "notify":
+            if "notified_on" not in rec._fields:
+                raise UserError(_("Install the DISHA Event Email module to email members."))
+            rec.with_context(resend=bool(d.get("resend"))).action_notify_members()
+            return {"ok": True, "sent": rec.notified_count}
         else:
             raise UserError(_("Unknown action."))
         return {"ok": True}
