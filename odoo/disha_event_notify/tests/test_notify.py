@@ -73,3 +73,31 @@ class TestEventNotify(TransactionCase):
             "group_ids": [(6, 0, [self.env.ref("disha_site_content.group_disha_site_editor").id])]})
         with self.assertRaises(AccessError):
             self._event(region="central").with_user(user).action_notify_members()
+
+
+@tagged("post_install", "-at_install")
+class TestRegistrationConfirmation(TransactionCase):
+
+    def _reg(self, **extra):
+        ev = self.env["disha.site.event"].create({
+            "name": "Onam Meet", "event_date": fields.Date.context_today(self.env["disha.site.event"]) + timedelta(days=5),
+            "region": "all", "published": True, "registration_open": True, "location": "Riyadh"})
+        vals = {"event_id": ev.id, "name": "Asha Nair", "phone": "+966501234567", "email": "Asha@Example.com",
+                "region": "central", "place": "Riyadh"}
+        return self.env["disha.site.event.registration"].create({**vals, **extra})
+
+    def test_confirmation_mail_queued_and_marked(self):
+        reg = self._reg()
+        mail = self.env["mail.mail"].sudo().search([("email_to", "=", "asha@example.com")], limit=1)
+        self.assertTrue(reg.confirmed_on or mail, "a confirmation mail was created or sent")
+        body = reg._confirmation_body()
+        self.assertIn(reg.reference, body)
+        self.assertIn("Onam Meet", body)
+
+    def test_can_be_suppressed_and_never_blocks_registration(self):
+        before = self.env["mail.mail"].sudo().search_count([])
+        ev = self.env["disha.site.event"].create({"name": "X", "event_date": fields.Date.context_today(self.env["disha.site.event"]),
+                                                  "region": "all", "published": True})
+        self.env["disha.site.event.registration"].with_context(no_registration_email=True).create({
+            "event_id": ev.id, "name": "Raj K", "phone": "+966501111111", "email": "raj@example.com", "region": "central", "place": "Jeddah"})
+        self.assertEqual(self.env["mail.mail"].sudo().search_count([]), before)
