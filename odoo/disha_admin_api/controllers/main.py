@@ -188,9 +188,32 @@ class DishaAdminApi(http.Controller):
         stamp = int(rec.write_date.timestamp()) if rec.write_date else 0
         return f"/disha/site-media/{model}/{rec.id}/{field}?v={stamp}" if rec[field] else ""
 
+    def _ensure_default_texts(self, env):
+        """Create text records added to the seed after install (seed is noupdate), so new
+        editable fields appear without a module upgrade. Never touches existing records."""
+        try:
+            from lxml import etree
+            from odoo.tools import file_path
+            tree = etree.parse(file_path("disha_site_content/data/seed.xml"))
+        except Exception:
+            _logger.warning("DISHA: could not read text seed", exc_info=True)
+            return
+        Text = env["disha.site.text"].sudo()
+        have = set(Text.with_context(active_test=False).search([]).mapped("key"))
+        vals_list = []
+        for rec in tree.iterfind(".//record[@model='disha.site.text']"):
+            vals = {f.get("name"): (f.text or "") for f in rec.iterfind("field")}
+            if vals.get("key") and vals["key"] not in have:
+                if "sequence" in vals:
+                    vals["sequence"] = int(vals["sequence"] or 10)
+                vals_list.append(vals)
+        if vals_list:
+            Text.create(vals_list)
+
     def _texts(self, env, method, kw):
         Text = env["disha.site.text"]
         if method == "GET":
+            self._ensure_default_texts(env)
             return {"ok": True, "texts": [{
                 "id": t.id, "key": t.key, "page": t.page, "label": t.label, "kind": t.kind,
                 "value": t.value or "", "default": t.default_value or "", "changed": t.is_changed,
