@@ -55,7 +55,7 @@ export async function Hero() {
             <span className="size-2 rounded-full bg-saffron-500" /> {c.t("home.hero.badge")}
           </span>
           <h1 className="anim-up delay-1 mt-6 text-5xl font-extrabold leading-[1.04] tracking-[-0.03em] text-white sm:text-6xl lg:text-[68px]">
-            {c.t("home.hero.title_main")} <span className="text-[#f58b1f]">{c.t("home.hero.title_accent")}</span>
+            <Lines text={c.t("home.hero.title_main")} /> <span className="text-[#f58b1f]"><Lines text={c.t("home.hero.title_accent")} /></span>{c.t("home.hero.title_end") && <> <Lines text={c.t("home.hero.title_end")} /></>}
           </h1>
           <p className="anim-up delay-2 mt-6 max-w-[540px] text-lg leading-relaxed text-slate-200 sm:text-xl">{c.t("home.hero.intro")}</p>
           <div className="anim-up delay-3 mt-9 flex flex-wrap gap-3.5">
@@ -330,4 +330,10 @@ export async function ContactStrip() {
       </div>
     </Section>
   );
+}
+
+/** Staff type "|" in a headline to force a new line. */
+function Lines({ text }: { text: string }) {
+  const parts = text.split("|").map((p) => p.trim());
+  return <>{parts.map((p, i) => <span key={i}>{i > 0 && <br />}{p}</span>)}</>;
 }

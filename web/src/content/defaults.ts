@@ -104,8 +104,9 @@ export const TEXTS: Record<string, TextDef> = {
   "footer.terms": ["Menu & footer", "Footer link: Terms", "Terms & Conditions"],
   // ---- Home
   "home.hero.badge": ["Home", "Hero badge", "DISHA · Kingdom of Saudi Arabia"],
-  "home.hero.title_main": ["Home", "Hero headline (white part)", "Aligning India and Saudi Arabia,"],
-  "home.hero.title_accent": ["Home", "Hero headline (orange word)", "Holistically.", ],
+  "home.hero.title_main": ["Home", "Hero headline – white part (use | for a new line)", "Aligning India and Saudi Arabia,"],
+  "home.hero.title_accent": ["Home", "Hero headline – orange part (use | for a new line)", "Holistically."],
+  "home.hero.title_end": ["Home", "Hero headline – last white part (optional, use | for a new line)", ""],
   "home.hero.intro": ["Home", "Hero paragraph", "Cultural enrichment combined with social service to create a loving community, through yoga, culture, welfare and volunteering across the Kingdom.", "text"],
   "home.hero.cta1": ["Home", "Hero button 1", "Become a Member"],
   "home.hero.cta1.link": ["Home", "Hero button 1 – link (page or https://…)", "/membership"],
