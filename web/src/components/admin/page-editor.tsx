@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { api, btnDanger, btnGhost, errText, field } from "./api";
 import { Card, type Item, type Meta } from "./items-editor";
-import { Row, type Text } from "./texts-editor";
+import { Row, linksAfterLabels, type Text } from "./texts-editor";
 
 /** Text "page" label -> public URL shown in the live preview. */
 export const PAGE_URLS: Record<string, string> = {
@@ -110,7 +110,7 @@ export function PageEditor() {
   const collItems = items.filter((i) => i.collection === coll);
   const editing = items.find((i) => i.id === activeItem);
   useEffect(() => { if (colls.length && !colls.includes(coll)) setColl(colls[0]); }, [colls, coll]);
-  const rows = content.filter((t) => t.page === page && sectionOf(t.key) === section);
+  const rows = linksAfterLabels(content.filter((t) => t.page === page && sectionOf(t.key) === section));
 
   useEffect(() => { if (sections.length && !sections.includes(section)) setSection(sections[0]); }, [sections, section]);
   useEffect(() => {

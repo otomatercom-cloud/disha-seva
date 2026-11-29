@@ -4,6 +4,18 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { api, btnDanger, btnGhost, btnPrimary, errText, field, fileToB64 } from "./api";
 
 export type Text = { id: number; key: string; page: string; label: string; kind: "line" | "text" | "long" | "image"; value: string; default: string; changed: boolean; image: string };
+const LINK_KEY = /^(nav\.\w+|home\.hero\.cta\d)\.link$/;
+/** Put each button/menu "– link" row straight after its label row. */
+export function linksAfterLabels<T extends { key: string }>(rows: T[]): T[] {
+  const links = new Map(rows.filter((r) => LINK_KEY.test(r.key)).map((r) => [r.key.replace(/\.link$/, ""), r]));
+  const out: T[] = [];
+  for (const r of rows) {
+    if (LINK_KEY.test(r.key) && rows.some((x) => x.key === r.key.replace(/\.link$/, ""))) continue;
+    out.push(r);
+    const l = links.get(r.key); if (l) out.push(l);
+  }
+  return out;
+}
 export type TextsMode = "content" | "menu" | "theme";
 const MENU = "Menu & footer";
 const SITE = "Site-wide";
@@ -84,7 +96,7 @@ export function TextsEditor({ mode }: { mode: TextsMode }) {
 
   const inMode = useMemo(() => (texts ?? []).filter((t) => (mode === "menu" ? t.page === MENU || t.page === SITE : mode === "theme" ? t.page === THEME : t.page !== MENU && t.page !== THEME && t.page !== SITE)), [texts, mode]);
   const pages = useMemo(() => [...new Set(inMode.map((t) => t.page))], [inMode]);
-  const shown = inMode.filter((t) => (mode !== "content" || q || !page || t.page === page) && (!q || (t.label + t.key + t.value).toLowerCase().includes(q.toLowerCase())));
+  const shown = linksAfterLabels(inMode).filter((t) => (mode !== "content" || q || !page || t.page === page) && (!q || (t.label + t.key + t.value).toLowerCase().includes(q.toLowerCase())));
 
   if (!texts) return <p className="p-6 text-slate-500">{msg?.m ?? "Loading…"}</p>;
   return (
