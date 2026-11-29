@@ -91,6 +91,15 @@
             <field name="default_value">Home</field>
             <field name="sequence">100</field>
         </record>
+        <record id="text_nav_home_link" model="disha.site.text">
+            <field name="key">nav.home.link</field>
+            <field name="page">Menu &amp; footer</field>
+            <field name="label">Menu: Home – link (page or https://…)</field>
+            <field name="kind">line</field>
+            <field name="value">/</field>
+            <field name="default_value">/</field>
+            <field name="sequence">110</field>
+        </record>
         <record id="text_nav_about" model="disha.site.text">
             <field name="key">nav.about</field>
             <field name="page">Menu &amp; footer</field>
@@ -98,7 +107,16 @@
             <field name="kind">line</field>
             <field name="value">About Us</field>
             <field name="default_value">About Us</field>
-            <field name="sequence">110</field>
+            <field name="sequence">120</field>
+        </record>
+        <record id="text_nav_about_link" model="disha.site.text">
+            <field name="key">nav.about.link</field>
+            <field name="page">Menu &amp; footer</field>
+            <field name="label">Menu: About – link (page or https://…)</field>
+            <field name="kind">line</field>
+            <field name="value">/about</field>
+            <field name="default_value">/about</field>
+            <field name="sequence">130</field>
         </record>
         <record id="text_nav_indians" model="disha.site.text">
             <field name="key">nav.indians</field>
@@ -107,7 +125,16 @@
             <field name="kind">line</field>
             <field name="value">Indians in KSA</field>
             <field name="default_value">Indians in KSA</field>
-            <field name="sequence">120</field>
+            <field name="sequence">140</field>
+        </record>
+        <record id="text_nav_indians_link" model="disha.site.text">
+            <field name="key">nav.indians.link</field>
+            <field name="page">Menu &amp; footer</field>
+            <field name="label">Menu: Indians in KSA – link (page or https://…)</field>
+            <field name="kind">line</field>
+            <field name="value">/indians-in-ksa</field>
+            <field name="default_value">/indians-in-ksa</field>
+            <field name="sequence">150</field>
         </record>
         <record id="text_nav_seva" model="disha.site.text">
             <field name="key">nav.seva</field>
@@ -116,7 +143,16 @@
             <field name="kind">line</field>
             <field name="value">Our Activities</field>
             <field name="default_value">Our Activities</field>
-            <field name="sequence">130</field>
+            <field name="sequence">160</field>
+        </record>
+        <record id="text_nav_seva_link" model="disha.site.text">
+            <field name="key">nav.seva.link</field>
+            <field name="page">Menu &amp; footer</field>
+            <field name="label">Menu: Activities – link (page or https://…)</field>
+            <field name="kind">line</field>
+            <field name="value">/seva-activities</field>
+            <field name="default_value">/seva-activities</field>
+            <field name="sequence">170</field>
         </record>
         <record id="text_nav_gallery" model="disha.site.text">
             <field name="key">nav.gallery</field>
@@ -125,7 +161,16 @@
             <field name="kind">line</field>
             <field name="value">Gallery</field>
             <field name="default_value">Gallery</field>
-            <field name="sequence">140</field>
+            <field name="sequence">180</field>
+        </record>
+        <record id="text_nav_gallery_link" model="disha.site.text">
+            <field name="key">nav.gallery.link</field>
+            <field name="page">Menu &amp; footer</field>
+            <field name="label">Menu: Gallery – link (page or https://…)</field>
+            <field name="kind">line</field>
+            <field name="value">/gallery</field>
+            <field name="default_value">/gallery</field>
+            <field name="sequence">190</field>
         </record>
         <record id="text_nav_collab" model="disha.site.text">
             <field name="key">nav.collab</field>
@@ -134,7 +179,16 @@
             <field name="kind">line</field>
             <field name="value">Partners</field>
             <field name="default_value">Partners</field>
-            <field name="sequence">150</field>
+            <field name="sequence">200</field>
+        </record>
+        <record id="text_nav_collab_link" model="disha.site.text">
+            <field name="key">nav.collab.link</field>
+            <field name="page">Menu &amp; footer</field>
+            <field name="label">Menu: Collaborations – link (page or https://…)</field>
+            <field name="kind">line</field>
+            <field name="value">/collaborations</field>
+            <field name="default_value">/collaborations</field>
+            <field name="sequence">210</field>
         </record>
         <record id="text_nav_reports" model="disha.site.text">
             <field name="key">nav.reports</field>
@@ -143,7 +197,16 @@
             <field name="kind">line</field>
             <field name="value">Reports</field>
             <field name="default_value">Reports</field>
-            <field name="sequence">160</field>
+            <field name="sequence">220</field>
+        </record>
+        <record id="text_nav_reports_link" model="disha.site.text">
+            <field name="key">nav.reports.link</field>
+            <field name="page">Menu &amp; footer</field>
+            <field name="label">Menu: Reports – link (page or https://…)</field>
+            <field name="kind">line</field>
+            <field name="value">/reports</field>
+            <field name="default_value">/reports</field>
+            <field name="sequence">230</field>
         </record>
         <record id="text_nav_contact" model="disha.site.text">
             <field name="key">nav.contact</field>
@@ -152,7 +215,16 @@
             <field name="kind">line</field>
             <field name="value">Contact</field>
             <field name="default_value">Contact</field>
-            <field name="sequence">170</field>
+            <field name="sequence">240</field>
+        </record>
+        <record id="text_nav_contact_link" model="disha.site.text">
+            <field name="key">nav.contact.link</field>
+            <field name="page">Menu &amp; footer</field>
+            <field name="label">Menu: Contact – link (page or https://…)</field>
+            <field name="kind">line</field>
+            <field name="value">/contact</field>
+            <field name="default_value">/contact</field>
+            <field name="sequence">250</field>
         </record>
         <record id="text_nav_support" model="disha.site.text">
             <field name="key">nav.support</field>
@@ -161,7 +233,16 @@
             <field name="kind">line</field>
             <field name="value">Support</field>
             <field name="default_value">Support</field>
-            <field name="sequence">180</field>
+            <field name="sequence">260</field>
+        </record>
+        <record id="text_nav_support_link" model="disha.site.text">
+            <field name="key">nav.support.link</field>
+            <field name="page">Menu &amp; footer</field>
+            <field name="label">Menu: Support – link (page or https://…)</field>
+            <field name="kind">line</field>
+            <field name="value">/support</field>
+            <field name="default_value">/support</field>
+            <field name="sequence">270</field>
         </record>
         <record id="text_navshow_about" model="disha.site.text">
             <field name="key">navshow.about</field>
@@ -170,7 +251,7 @@
             <field name="kind">line</field>
             <field name="value">yes</field>
             <field name="default_value">yes</field>
-            <field name="sequence">190</field>
+            <field name="sequence">280</field>
         </record>
         <record id="text_navshow_indians" model="disha.site.text">
             <field name="key">navshow.indians</field>
@@ -179,7 +260,7 @@
             <field name="kind">line</field>
             <field name="value">yes</field>
             <field name="default_value">yes</field>
-            <field name="sequence">200</field>
+            <field name="sequence">290</field>
         </record>
         <record id="text_navshow_seva" model="disha.site.text">
             <field name="key">navshow.seva</field>
@@ -188,7 +269,7 @@
             <field name="kind">line</field>
             <field name="value">yes</field>
             <field name="default_value">yes</field>
-            <field name="sequence">210</field>
+            <field name="sequence">300</field>
         </record>
         <record id="text_navshow_gallery" model="disha.site.text">
             <field name="key">navshow.gallery</field>
@@ -197,7 +278,7 @@
             <field name="kind">line</field>
             <field name="value">yes</field>
             <field name="default_value">yes</field>
-            <field name="sequence">220</field>
+            <field name="sequence">310</field>
         </record>
         <record id="text_navshow_collab" model="disha.site.text">
             <field name="key">navshow.collab</field>
@@ -206,7 +287,7 @@
             <field name="kind">line</field>
             <field name="value">yes</field>
             <field name="default_value">yes</field>
-            <field name="sequence">230</field>
+            <field name="sequence">320</field>
         </record>
         <record id="text_navshow_reports" model="disha.site.text">
             <field name="key">navshow.reports</field>
@@ -215,7 +296,7 @@
             <field name="kind">line</field>
             <field name="value">yes</field>
             <field name="default_value">yes</field>
-            <field name="sequence">240</field>
+            <field name="sequence">330</field>
         </record>
         <record id="text_navshow_contact" model="disha.site.text">
             <field name="key">navshow.contact</field>
@@ -224,7 +305,7 @@
             <field name="kind">line</field>
             <field name="value">yes</field>
             <field name="default_value">yes</field>
-            <field name="sequence">250</field>
+            <field name="sequence">340</field>
         </record>
         <record id="text_navshow_support" model="disha.site.text">
             <field name="key">navshow.support</field>
@@ -233,7 +314,7 @@
             <field name="kind">line</field>
             <field name="value">yes</field>
             <field name="default_value">yes</field>
-            <field name="sequence">260</field>
+            <field name="sequence">350</field>
         </record>
         <record id="text_theme_primary" model="disha.site.text">
             <field name="key">theme.primary</field>
@@ -242,7 +323,7 @@
             <field name="kind">line</field>
             <field name="value">#1d6b52</field>
             <field name="default_value">#1d6b52</field>
-            <field name="sequence">270</field>
+            <field name="sequence">360</field>
         </record>
         <record id="text_theme_dark" model="disha.site.text">
             <field name="key">theme.dark</field>
@@ -251,7 +332,7 @@
             <field name="kind">line</field>
             <field name="value">#0f3d2e</field>
             <field name="default_value">#0f3d2e</field>
-            <field name="sequence">280</field>
+            <field name="sequence">370</field>
         </record>
         <record id="text_theme_footer" model="disha.site.text">
             <field name="key">theme.footer</field>
@@ -260,7 +341,7 @@
             <field name="kind">line</field>
             <field name="value">#0a2a1f</field>
             <field name="default_value">#0a2a1f</field>
-            <field name="sequence">290</field>
+            <field name="sequence">380</field>
         </record>
         <record id="text_theme_soft" model="disha.site.text">
             <field name="key">theme.soft</field>
@@ -269,7 +350,7 @@
             <field name="kind">line</field>
             <field name="value">#eef6f2</field>
             <field name="default_value">#eef6f2</field>
-            <field name="sequence">300</field>
+            <field name="sequence">390</field>
         </record>
         <record id="text_theme_accent" model="disha.site.text">
             <field name="key">theme.accent</field>
@@ -278,7 +359,7 @@
             <field name="kind">line</field>
             <field name="value">#f58b1f</field>
             <field name="default_value">#f58b1f</field>
-            <field name="sequence">310</field>
+            <field name="sequence">400</field>
         </record>
         <record id="text_theme_button" model="disha.site.text">
             <field name="key">theme.button</field>
@@ -287,7 +368,7 @@
             <field name="kind">line</field>
             <field name="value">#c2680a</field>
             <field name="default_value">#c2680a</field>
-            <field name="sequence">320</field>
+            <field name="sequence">410</field>
         </record>
         <record id="text_theme_button_dark" model="disha.site.text">
             <field name="key">theme.button_dark</field>
@@ -296,7 +377,7 @@
             <field name="kind">line</field>
             <field name="value">#b45309</field>
             <field name="default_value">#b45309</field>
-            <field name="sequence">330</field>
+            <field name="sequence">420</field>
         </record>
         <record id="text_footer_support" model="disha.site.text">
             <field name="key">footer.support</field>
@@ -305,7 +386,7 @@
             <field name="kind">line</field>
             <field name="value">Track a Support Request</field>
             <field name="default_value">Track a Support Request</field>
-            <field name="sequence">340</field>
+            <field name="sequence">430</field>
         </record>
         <record id="text_footer_about" model="disha.site.text">
             <field name="key">footer.about</field>
@@ -314,7 +395,7 @@
             <field name="kind">text</field>
             <field name="value">A leading socio-cultural organisation in the Kingdom of Saudi Arabia, working for cultural enrichment and social service.</field>
             <field name="default_value">A leading socio-cultural organisation in the Kingdom of Saudi Arabia, working for cultural enrichment and social service.</field>
-            <field name="sequence">350</field>
+            <field name="sequence">440</field>
         </record>
         <record id="text_footer_explore" model="disha.site.text">
             <field name="key">footer.explore</field>
@@ -323,7 +404,7 @@
             <field name="kind">line</field>
             <field name="value">Explore</field>
             <field name="default_value">Explore</field>
-            <field name="sequence">360</field>
+            <field name="sequence">450</field>
         </record>
         <record id="text_footer_join" model="disha.site.text">
             <field name="key">footer.join</field>
@@ -332,7 +413,7 @@
             <field name="kind">line</field>
             <field name="value">Membership Application</field>
             <field name="default_value">Membership Application</field>
-            <field name="sequence">370</field>
+            <field name="sequence">460</field>
         </record>
         <record id="text_footer_contact" model="disha.site.text">
             <field name="key">footer.contact</field>
@@ -341,7 +422,7 @@
             <field name="kind">line</field>
             <field name="value">Contact</field>
             <field name="default_value">Contact</field>
-            <field name="sequence">380</field>
+            <field name="sequence">470</field>
         </record>
         <record id="text_footer_rights" model="disha.site.text">
             <field name="key">footer.rights</field>
@@ -350,7 +431,7 @@
             <field name="kind">line</field>
             <field name="value">All rights reserved.</field>
             <field name="default_value">All rights reserved.</field>
-            <field name="sequence">390</field>
+            <field name="sequence">480</field>
         </record>
         <record id="text_footer_privacy" model="disha.site.text">
             <field name="key">footer.privacy</field>
@@ -359,7 +440,7 @@
             <field name="kind">line</field>
             <field name="value">Privacy Policy</field>
             <field name="default_value">Privacy Policy</field>
-            <field name="sequence">400</field>
+            <field name="sequence">490</field>
         </record>
         <record id="text_footer_terms" model="disha.site.text">
             <field name="key">footer.terms</field>
@@ -368,7 +449,7 @@
             <field name="kind">line</field>
             <field name="value">Terms &amp; Conditions</field>
             <field name="default_value">Terms &amp; Conditions</field>
-            <field name="sequence">410</field>
+            <field name="sequence">500</field>
         </record>
         <record id="text_home_hero_badge" model="disha.site.text">
             <field name="key">home.hero.badge</field>
@@ -377,7 +458,7 @@
             <field name="kind">line</field>
             <field name="value">DISHA · Kingdom of Saudi Arabia</field>
             <field name="default_value">DISHA · Kingdom of Saudi Arabia</field>
-            <field name="sequence">420</field>
+            <field name="sequence">510</field>
         </record>
         <record id="text_home_hero_title_main" model="disha.site.text">
             <field name="key">home.hero.title_main</field>
@@ -386,7 +467,7 @@
             <field name="kind">line</field>
             <field name="value">Aligning India and Saudi Arabia,</field>
             <field name="default_value">Aligning India and Saudi Arabia,</field>
-            <field name="sequence">430</field>
+            <field name="sequence">520</field>
         </record>
         <record id="text_home_hero_title_accent" model="disha.site.text">
             <field name="key">home.hero.title_accent</field>
@@ -395,7 +476,7 @@
             <field name="kind">line</field>
             <field name="value">Holistically.</field>
             <field name="default_value">Holistically.</field>
-            <field name="sequence">440</field>
+            <field name="sequence">530</field>
         </record>
         <record id="text_home_hero_intro" model="disha.site.text">
             <field name="key">home.hero.intro</field>
@@ -404,7 +485,7 @@
             <field name="kind">text</field>
             <field name="value">Cultural enrichment combined with social service to create a loving community, through yoga, culture, welfare and volunteering across the Kingdom.</field>
             <field name="default_value">Cultural enrichment combined with social service to create a loving community, through yoga, culture, welfare and volunteering across the Kingdom.</field>
-            <field name="sequence">450</field>
+            <field name="sequence">540</field>
         </record>
         <record id="text_home_hero_cta1" model="disha.site.text">
             <field name="key">home.hero.cta1</field>
@@ -413,7 +494,16 @@
             <field name="kind">line</field>
             <field name="value">Become a Member</field>
             <field name="default_value">Become a Member</field>
-            <field name="sequence">460</field>
+            <field name="sequence">550</field>
+        </record>
+        <record id="text_home_hero_cta1_link" model="disha.site.text">
+            <field name="key">home.hero.cta1.link</field>
+            <field name="page">Home</field>
+            <field name="label">Hero button 1 – link (page or https://…)</field>
+            <field name="kind">line</field>
+            <field name="value">/membership</field>
+            <field name="default_value">/membership</field>
+            <field name="sequence">560</field>
         </record>
         <record id="text_home_hero_cta2" model="disha.site.text">
             <field name="key">home.hero.cta2</field>
@@ -422,7 +512,16 @@
             <field name="kind">line</field>
             <field name="value">Our Activities</field>
             <field name="default_value">Our Activities</field>
-            <field name="sequence">470</field>
+            <field name="sequence">570</field>
+        </record>
+        <record id="text_home_hero_cta2_link" model="disha.site.text">
+            <field name="key">home.hero.cta2.link</field>
+            <field name="page">Home</field>
+            <field name="label">Hero button 2 – link (page or https://…)</field>
+            <field name="kind">line</field>
+            <field name="value">/seva-activities</field>
+            <field name="default_value">/seva-activities</field>
+            <field name="sequence">580</field>
         </record>
         <record id="text_home_hero_cta3" model="disha.site.text">
             <field name="key">home.hero.cta3</field>
@@ -431,7 +530,16 @@
             <field name="kind">line</field>
             <field name="value">About Us</field>
             <field name="default_value">About Us</field>
-            <field name="sequence">480</field>
+            <field name="sequence">590</field>
+        </record>
+        <record id="text_home_hero_cta3_link" model="disha.site.text">
+            <field name="key">home.hero.cta3.link</field>
+            <field name="page">Home</field>
+            <field name="label">Hero button 3 – link (page or https://…)</field>
+            <field name="kind">line</field>
+            <field name="value">/about</field>
+            <field name="default_value">/about</field>
+            <field name="sequence">600</field>
         </record>
         <record id="text_home_intro_image" model="disha.site.text">
             <field name="key">home.intro.image</field>
@@ -440,7 +548,7 @@
             <field name="kind">image</field>
             <field name="value"></field>
             <field name="default_value"></field>
-            <field name="sequence">490</field>
+            <field name="sequence">610</field>
         </record>
         <record id="text_home_intro_image_alt" model="disha.site.text">
             <field name="key">home.intro.image_alt</field>
@@ -449,7 +557,7 @@
             <field name="kind">line</field>
             <field name="value">Mass yoga performance at a DISHA Yoga Meet</field>
             <field name="default_value">Mass yoga performance at a DISHA Yoga Meet</field>
-            <field name="sequence">500</field>
+            <field name="sequence">620</field>
         </record>
         <record id="text_home_intro_badge" model="disha.site.text">
             <field name="key">home.intro.badge</field>
@@ -458,7 +566,7 @@
             <field name="kind">line</field>
             <field name="value">Serving since 2021</field>
             <field name="default_value">Serving since 2021</field>
-            <field name="sequence">510</field>
+            <field name="sequence">630</field>
         </record>
         <record id="text_home_intro_eyebrow" model="disha.site.text">
             <field name="key">home.intro.eyebrow</field>
@@ -467,7 +575,7 @@
             <field name="kind">line</field>
             <field name="value">About DISHA</field>
             <field name="default_value">About DISHA</field>
-            <field name="sequence">520</field>
+            <field name="sequence">640</field>
         </record>
         <record id="text_home_intro_title" model="disha.site.text">
             <field name="key">home.intro.title</field>
@@ -476,7 +584,7 @@
             <field name="kind">line</field>
             <field name="value">A socio-cultural family across the Kingdom</field>
             <field name="default_value">A socio-cultural family across the Kingdom</field>
-            <field name="sequence">530</field>
+            <field name="sequence">650</field>
         </record>
         <record id="text_home_intro_body" model="disha.site.text">
             <field name="key">home.intro.body</field>
@@ -485,7 +593,7 @@
             <field name="kind">text</field>
             <field name="value">DISHA was officially inaugurated on 23 June 2021 and works with the Embassy of India Riyadh, the Saudi Yoga Committee, the Arab Yoga Foundation and Saudi cultural organisations, besides many community welfare activities for both Indian and Saudi people.</field>
             <field name="default_value">DISHA was officially inaugurated on 23 June 2021 and works with the Embassy of India Riyadh, the Saudi Yoga Committee, the Arab Yoga Foundation and Saudi cultural organisations, besides many community welfare activities for both Indian and Saudi people.</field>
-            <field name="sequence">540</field>
+            <field name="sequence">660</field>
         </record>
         <record id="text_home_intro_link" model="disha.site.text">
             <field name="key">home.intro.link</field>
@@ -494,7 +602,7 @@
             <field name="kind">line</field>
             <field name="value">Learn more about us</field>
             <field name="default_value">Learn more about us</field>
-            <field name="sequence">550</field>
+            <field name="sequence">670</field>
         </record>
         <record id="text_home_pillars_eyebrow" model="disha.site.text">
             <field name="key">home.pillars.eyebrow</field>
@@ -503,7 +611,7 @@
             <field name="kind">line</field>
             <field name="value">What we do</field>
             <field name="default_value">What we do</field>
-            <field name="sequence">560</field>
+            <field name="sequence">680</field>
         </record>
         <record id="text_home_pillars_title" model="disha.site.text">
             <field name="key">home.pillars.title</field>
@@ -512,7 +620,7 @@
             <field name="kind">line</field>
             <field name="value">Culture, service and community</field>
             <field name="default_value">Culture, service and community</field>
-            <field name="sequence">570</field>
+            <field name="sequence">690</field>
         </record>
         <record id="text_home_impact_eyebrow" model="disha.site.text">
             <field name="key">home.impact.eyebrow</field>
@@ -521,7 +629,7 @@
             <field name="kind">line</field>
             <field name="value">Our reach</field>
             <field name="default_value">Our reach</field>
-            <field name="sequence">580</field>
+            <field name="sequence">700</field>
         </record>
         <record id="text_home_impact_number" model="disha.site.text">
             <field name="key">home.impact.number</field>
@@ -530,7 +638,7 @@
             <field name="kind">line</field>
             <field name="value">3250</field>
             <field name="default_value">3250</field>
-            <field name="sequence">590</field>
+            <field name="sequence">710</field>
         </record>
         <record id="text_home_impact_suffix" model="disha.site.text">
             <field name="key">home.impact.suffix</field>
@@ -539,7 +647,7 @@
             <field name="kind">line</field>
             <field name="value">+</field>
             <field name="default_value">+</field>
-            <field name="sequence">600</field>
+            <field name="sequence">720</field>
         </record>
         <record id="text_home_impact_text" model="disha.site.text">
             <field name="key">home.impact.text</field>
@@ -548,7 +656,7 @@
             <field name="kind">text</field>
             <field name="value">active volunteers from different parts of India, working through 232 centres across the Kingdom of Saudi Arabia.</field>
             <field name="default_value">active volunteers from different parts of India, working through 232 centres across the Kingdom of Saudi Arabia.</field>
-            <field name="sequence">610</field>
+            <field name="sequence">730</field>
         </record>
         <record id="text_home_events_eyebrow" model="disha.site.text">
             <field name="key">home.events.eyebrow</field>
@@ -557,7 +665,7 @@
             <field name="kind">line</field>
             <field name="value">Events</field>
             <field name="default_value">Events</field>
-            <field name="sequence">620</field>
+            <field name="sequence">740</field>
         </record>
         <record id="text_home_events_title" model="disha.site.text">
             <field name="key">home.events.title</field>
@@ -566,7 +674,7 @@
             <field name="kind">line</field>
             <field name="value">Upcoming events and gatherings</field>
             <field name="default_value">Upcoming events and gatherings</field>
-            <field name="sequence">630</field>
+            <field name="sequence">750</field>
         </record>
         <record id="text_home_events_intro" model="disha.site.text">
             <field name="key">home.events.intro</field>
@@ -575,7 +683,7 @@
             <field name="kind">line</field>
             <field name="value">Yoga meets, cultural programmes and welfare drives across the Kingdom. Everyone is welcome.</field>
             <field name="default_value">Yoga meets, cultural programmes and welfare drives across the Kingdom. Everyone is welcome.</field>
-            <field name="sequence">640</field>
+            <field name="sequence">760</field>
         </record>
         <record id="text_home_events_empty" model="disha.site.text">
             <field name="key">home.events.empty</field>
@@ -584,7 +692,7 @@
             <field name="kind">line</field>
             <field name="value">New events will be announced here soon.</field>
             <field name="default_value">New events will be announced here soon.</field>
-            <field name="sequence">650</field>
+            <field name="sequence">770</field>
         </record>
         <record id="text_events_reg_button" model="disha.site.text">
             <field name="key">events.reg.button</field>
@@ -593,7 +701,7 @@
             <field name="kind">line</field>
             <field name="value">Register</field>
             <field name="default_value">Register</field>
-            <field name="sequence">660</field>
+            <field name="sequence">780</field>
         </record>
         <record id="text_events_reg_title" model="disha.site.text">
             <field name="key">events.reg.title</field>
@@ -602,7 +710,7 @@
             <field name="kind">line</field>
             <field name="value">Register for this event</field>
             <field name="default_value">Register for this event</field>
-            <field name="sequence">670</field>
+            <field name="sequence">790</field>
         </record>
         <record id="text_events_reg_intro" model="disha.site.text">
             <field name="key">events.reg.intro</field>
@@ -611,7 +719,7 @@
             <field name="kind">line</field>
             <field name="value">Fill in your details and we will see you there.</field>
             <field name="default_value">Fill in your details and we will see you there.</field>
-            <field name="sequence">680</field>
+            <field name="sequence">800</field>
         </record>
         <record id="text_events_reg_name" model="disha.site.text">
             <field name="key">events.reg.name</field>
@@ -620,7 +728,7 @@
             <field name="kind">line</field>
             <field name="value">Full name</field>
             <field name="default_value">Full name</field>
-            <field name="sequence">690</field>
+            <field name="sequence">810</field>
         </record>
         <record id="text_events_reg_phone" model="disha.site.text">
             <field name="key">events.reg.phone</field>
@@ -629,7 +737,7 @@
             <field name="kind">line</field>
             <field name="value">Phone number</field>
             <field name="default_value">Phone number</field>
-            <field name="sequence">700</field>
+            <field name="sequence">820</field>
         </record>
         <record id="text_events_reg_email" model="disha.site.text">
             <field name="key">events.reg.email</field>
@@ -638,7 +746,7 @@
             <field name="kind">line</field>
             <field name="value">Email address</field>
             <field name="default_value">Email address</field>
-            <field name="sequence">710</field>
+            <field name="sequence">830</field>
         </record>
         <record id="text_events_reg_region" model="disha.site.text">
             <field name="key">events.reg.region</field>
@@ -647,7 +755,7 @@
             <field name="kind">line</field>
             <field name="value">Province</field>
             <field name="default_value">Province</field>
-            <field name="sequence">720</field>
+            <field name="sequence">840</field>
         </record>
         <record id="text_events_reg_place" model="disha.site.text">
             <field name="key">events.reg.place</field>
@@ -656,7 +764,7 @@
             <field name="kind">line</field>
             <field name="value">Place / city</field>
             <field name="default_value">Place / city</field>
-            <field name="sequence">730</field>
+            <field name="sequence">850</field>
         </record>
         <record id="text_events_reg_submit" model="disha.site.text">
             <field name="key">events.reg.submit</field>
@@ -665,7 +773,7 @@
             <field name="kind">line</field>
             <field name="value">Confirm registration</field>
             <field name="default_value">Confirm registration</field>
-            <field name="sequence">740</field>
+            <field name="sequence">860</field>
         </record>
         <record id="text_events_reg_success" model="disha.site.text">
             <field name="key">events.reg.success</field>
@@ -674,7 +782,7 @@
             <field name="kind">line</field>
             <field name="value">You are registered. Your reference is</field>
             <field name="default_value">You are registered. Your reference is</field>
-            <field name="sequence">750</field>
+            <field name="sequence">870</field>
         </record>
         <record id="text_events_reg_full" model="disha.site.text">
             <field name="key">events.reg.full</field>
@@ -683,7 +791,7 @@
             <field name="kind">line</field>
             <field name="value">Registration full</field>
             <field name="default_value">Registration full</field>
-            <field name="sequence">760</field>
+            <field name="sequence">880</field>
         </record>
         <record id="text_events_reg_duplicate" model="disha.site.text">
             <field name="key">events.reg.duplicate</field>
@@ -692,7 +800,7 @@
             <field name="kind">line</field>
             <field name="value">This email is already registered for the event.</field>
             <field name="default_value">This email is already registered for the event.</field>
-            <field name="sequence">770</field>
+            <field name="sequence">890</field>
         </record>
         <record id="text_events_reg_closed" model="disha.site.text">
             <field name="key">events.reg.closed</field>
@@ -701,7 +809,7 @@
             <field name="kind">line</field>
             <field name="value">Registration for this event is closed.</field>
             <field name="default_value">Registration for this event is closed.</field>
-            <field name="sequence">780</field>
+            <field name="sequence">900</field>
         </record>
         <record id="text_home_events_upcoming" model="disha.site.text">
             <field name="key">home.events.upcoming</field>
@@ -710,7 +818,7 @@
             <field name="kind">line</field>
             <field name="value">Upcoming</field>
             <field name="default_value">Upcoming</field>
-            <field name="sequence">790</field>
+            <field name="sequence">910</field>
         </record>
         <record id="text_home_events_past" model="disha.site.text">
             <field name="key">home.events.past</field>
@@ -719,7 +827,7 @@
             <field name="kind">line</field>
             <field name="value">Past event</field>
             <field name="default_value">Past event</field>
-            <field name="sequence">800</field>
+            <field name="sequence">920</field>
         </record>
         <record id="text_home_moments_eyebrow" model="disha.site.text">
             <field name="key">home.moments.eyebrow</field>
@@ -728,7 +836,7 @@
             <field name="kind">line</field>
             <field name="value">Our Moments</field>
             <field name="default_value">Our Moments</field>
-            <field name="sequence">810</field>
+            <field name="sequence">930</field>
         </record>
         <record id="text_home_moments_title" model="disha.site.text">
             <field name="key">home.moments.title</field>
@@ -737,7 +845,7 @@
             <field name="kind">line</field>
             <field name="value">Snapshots of community spirit</field>
             <field name="default_value">Snapshots of community spirit</field>
-            <field name="sequence">820</field>
+            <field name="sequence">940</field>
         </record>
         <record id="text_home_moments_intro" model="disha.site.text">
             <field name="key">home.moments.intro</field>
@@ -746,7 +854,7 @@
             <field name="kind">line</field>
             <field name="value">Yoga meets, cultural programmes and community service across Saudi Arabia.</field>
             <field name="default_value">Yoga meets, cultural programmes and community service across Saudi Arabia.</field>
-            <field name="sequence">830</field>
+            <field name="sequence">950</field>
         </record>
         <record id="text_home_moments_link" model="disha.site.text">
             <field name="key">home.moments.link</field>
@@ -755,7 +863,7 @@
             <field name="kind">line</field>
             <field name="value">View full gallery</field>
             <field name="default_value">View full gallery</field>
-            <field name="sequence">840</field>
+            <field name="sequence">960</field>
         </record>
         <record id="text_home_join_eyebrow" model="disha.site.text">
             <field name="key">home.join.eyebrow</field>
@@ -764,7 +872,7 @@
             <field name="kind">line</field>
             <field name="value">Membership</field>
             <field name="default_value">Membership</field>
-            <field name="sequence">850</field>
+            <field name="sequence">970</field>
         </record>
         <record id="text_home_join_title" model="disha.site.text">
             <field name="key">home.join.title</field>
@@ -773,7 +881,7 @@
             <field name="kind">line</field>
             <field name="value">Be part of the DISHA family.</field>
             <field name="default_value">Be part of the DISHA family.</field>
-            <field name="sequence">860</field>
+            <field name="sequence">980</field>
         </record>
         <record id="text_home_join_body" model="disha.site.text">
             <field name="key">home.join.body</field>
@@ -782,7 +890,7 @@
             <field name="kind">text</field>
             <field name="value">Indian nationals residing in the Kingdom of Saudi Arabia can apply as a General or Associate member. Apply online in a few minutes and receive your digital membership ID card once approved.</field>
             <field name="default_value">Indian nationals residing in the Kingdom of Saudi Arabia can apply as a General or Associate member. Apply online in a few minutes and receive your digital membership ID card once approved.</field>
-            <field name="sequence">870</field>
+            <field name="sequence">990</field>
         </record>
         <record id="text_home_join_note" model="disha.site.text">
             <field name="key">home.join.note</field>
@@ -791,7 +899,7 @@
             <field name="kind">line</field>
             <field name="value">General &amp; Associate membership · Digital ID card</field>
             <field name="default_value">General &amp; Associate membership · Digital ID card</field>
-            <field name="sequence">880</field>
+            <field name="sequence">1000</field>
         </record>
         <record id="text_home_collab_eyebrow" model="disha.site.text">
             <field name="key">home.collab.eyebrow</field>
@@ -800,7 +908,7 @@
             <field name="kind">line</field>
             <field name="value">Partners</field>
             <field name="default_value">Partners</field>
-            <field name="sequence">890</field>
+            <field name="sequence">1010</field>
         </record>
         <record id="text_home_collab_title" model="disha.site.text">
             <field name="key">home.collab.title</field>
@@ -809,7 +917,7 @@
             <field name="kind">line</field>
             <field name="value">Working together with embassies and institutions</field>
             <field name="default_value">Working together with embassies and institutions</field>
-            <field name="sequence">900</field>
+            <field name="sequence">1020</field>
         </record>
         <record id="text_home_collab_body" model="disha.site.text">
             <field name="key">home.collab.body</field>
@@ -818,7 +926,7 @@
             <field name="kind">text</field>
             <field name="value">DISHA collaborates with the Embassy of India Riyadh, the Saudi Yoga Committee, the Arab Yoga Foundation and community partners to deliver cultural and welfare programmes.</field>
             <field name="default_value">DISHA collaborates with the Embassy of India Riyadh, the Saudi Yoga Committee, the Arab Yoga Foundation and community partners to deliver cultural and welfare programmes.</field>
-            <field name="sequence">910</field>
+            <field name="sequence">1030</field>
         </record>
         <record id="text_home_collab_cta" model="disha.site.text">
             <field name="key">home.collab.cta</field>
@@ -827,7 +935,7 @@
             <field name="kind">line</field>
             <field name="value">Partnership enquiries</field>
             <field name="default_value">Partnership enquiries</field>
-            <field name="sequence">920</field>
+            <field name="sequence">1040</field>
         </record>
         <record id="text_home_reports_eyebrow" model="disha.site.text">
             <field name="key">home.reports.eyebrow</field>
@@ -836,7 +944,7 @@
             <field name="kind">line</field>
             <field name="value">Programmes and highlights</field>
             <field name="default_value">Programmes and highlights</field>
-            <field name="sequence">930</field>
+            <field name="sequence">1050</field>
         </record>
         <record id="text_home_contact_title" model="disha.site.text">
             <field name="key">home.contact.title</field>
@@ -845,7 +953,7 @@
             <field name="kind">line</field>
             <field name="value">Get in touch</field>
             <field name="default_value">Get in touch</field>
-            <field name="sequence">940</field>
+            <field name="sequence">1060</field>
         </record>
         <record id="text_about_title" model="disha.site.text">
             <field name="key">about.title</field>
@@ -854,7 +962,7 @@
             <field name="kind">line</field>
             <field name="value">About DISHA</field>
             <field name="default_value">About DISHA</field>
-            <field name="sequence">950</field>
+            <field name="sequence">1070</field>
         </record>
         <record id="text_about_intro" model="disha.site.text">
             <field name="key">about.intro</field>
@@ -863,7 +971,7 @@
             <field name="kind">text</field>
             <field name="value">Dedicated team for Indo Saudi Holistic Alignment: a leading socio-cultural organisation in the Kingdom of Saudi Arabia.</field>
             <field name="default_value">Dedicated team for Indo Saudi Holistic Alignment: a leading socio-cultural organisation in the Kingdom of Saudi Arabia.</field>
-            <field name="sequence">960</field>
+            <field name="sequence">1080</field>
         </record>
         <record id="text_about_article" model="disha.site.text">
             <field name="key">about.article</field>
@@ -888,7 +996,7 @@ DISHA is actively engaged in enhancing cultural exchange between India and Saudi
 Established in the year 2021, DISHA at present has a Saudi National Committee, 3 Regional committees in Dammam, Riyadh and Jeddah along with 18 Area Committees and 212 working centers which coordinates the activities in Saudi Arabia. DISHA has 3145 active Indian community members from different parts of India throughout the Kingdom to execute the mission along with The Embassy of India to the Kingdom of Saudi Arabia, cultural projects of the Kingdom - SALAM, Saudi Yoga Committee, Saudi Ministry of Sports and Arab Yoga foundation.
 
 Saudi Arabia is catching global attention with its rapid growth and infrastructural changes under the leadership of Custodian of two holy mosques his excellency, King Salman Bin Abdulaziz Al Saud and crown prince His Excellency Mohmmed Bin Salman Al Saud. DISHA offers all possible cooperation to this great country in its vision and mission.</field>
-            <field name="sequence">970</field>
+            <field name="sequence">1090</field>
         </record>
         <record id="text_about_show_formation" model="disha.site.text">
             <field name="key">about.show.formation</field>
@@ -897,7 +1005,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">no</field>
             <field name="default_value">no</field>
-            <field name="sequence">980</field>
+            <field name="sequence">1100</field>
         </record>
         <record id="text_about_show_stats" model="disha.site.text">
             <field name="key">about.show.stats</field>
@@ -906,7 +1014,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">yes</field>
             <field name="default_value">yes</field>
-            <field name="sequence">990</field>
+            <field name="sequence">1110</field>
         </record>
         <record id="text_about_show_vision" model="disha.site.text">
             <field name="key">about.show.vision</field>
@@ -915,7 +1023,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">yes</field>
             <field name="default_value">yes</field>
-            <field name="sequence">1000</field>
+            <field name="sequence">1120</field>
         </record>
         <record id="text_about_show_goals" model="disha.site.text">
             <field name="key">about.show.goals</field>
@@ -924,7 +1032,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">yes</field>
             <field name="default_value">yes</field>
-            <field name="sequence">1010</field>
+            <field name="sequence">1130</field>
         </record>
         <record id="text_about_show_forums" model="disha.site.text">
             <field name="key">about.show.forums</field>
@@ -933,7 +1041,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">yes</field>
             <field name="default_value">yes</field>
-            <field name="sequence">1020</field>
+            <field name="sequence">1140</field>
         </record>
         <record id="text_about_show_team" model="disha.site.text">
             <field name="key">about.show.team</field>
@@ -942,7 +1050,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">yes</field>
             <field name="default_value">yes</field>
-            <field name="sequence">1030</field>
+            <field name="sequence">1150</field>
         </record>
         <record id="text_about_show_support" model="disha.site.text">
             <field name="key">about.show.support</field>
@@ -951,7 +1059,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">yes</field>
             <field name="default_value">yes</field>
-            <field name="sequence">1040</field>
+            <field name="sequence">1160</field>
         </record>
         <record id="text_home_show_hero" model="disha.site.text">
             <field name="key">home.show.hero</field>
@@ -960,7 +1068,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">yes</field>
             <field name="default_value">yes</field>
-            <field name="sequence">1050</field>
+            <field name="sequence">1170</field>
         </record>
         <record id="text_home_show_marquee" model="disha.site.text">
             <field name="key">home.show.marquee</field>
@@ -969,7 +1077,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">yes</field>
             <field name="default_value">yes</field>
-            <field name="sequence">1060</field>
+            <field name="sequence">1180</field>
         </record>
         <record id="text_home_show_vision" model="disha.site.text">
             <field name="key">home.show.vision</field>
@@ -978,7 +1086,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">yes</field>
             <field name="default_value">yes</field>
-            <field name="sequence">1070</field>
+            <field name="sequence">1190</field>
         </record>
         <record id="text_home_show_intro" model="disha.site.text">
             <field name="key">home.show.intro</field>
@@ -987,7 +1095,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">yes</field>
             <field name="default_value">yes</field>
-            <field name="sequence">1080</field>
+            <field name="sequence">1200</field>
         </record>
         <record id="text_home_show_pillars" model="disha.site.text">
             <field name="key">home.show.pillars</field>
@@ -996,7 +1104,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">yes</field>
             <field name="default_value">yes</field>
-            <field name="sequence">1090</field>
+            <field name="sequence">1210</field>
         </record>
         <record id="text_home_show_impact" model="disha.site.text">
             <field name="key">home.show.impact</field>
@@ -1005,7 +1113,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">yes</field>
             <field name="default_value">yes</field>
-            <field name="sequence">1100</field>
+            <field name="sequence">1220</field>
         </record>
         <record id="text_home_show_events" model="disha.site.text">
             <field name="key">home.show.events</field>
@@ -1014,7 +1122,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">yes</field>
             <field name="default_value">yes</field>
-            <field name="sequence">1110</field>
+            <field name="sequence">1230</field>
         </record>
         <record id="text_home_show_moments" model="disha.site.text">
             <field name="key">home.show.moments</field>
@@ -1023,7 +1131,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">yes</field>
             <field name="default_value">yes</field>
-            <field name="sequence">1120</field>
+            <field name="sequence">1240</field>
         </record>
         <record id="text_home_show_join" model="disha.site.text">
             <field name="key">home.show.join</field>
@@ -1032,7 +1140,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">yes</field>
             <field name="default_value">yes</field>
-            <field name="sequence">1130</field>
+            <field name="sequence">1250</field>
         </record>
         <record id="text_home_show_collab" model="disha.site.text">
             <field name="key">home.show.collab</field>
@@ -1041,7 +1149,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">yes</field>
             <field name="default_value">yes</field>
-            <field name="sequence">1140</field>
+            <field name="sequence">1260</field>
         </record>
         <record id="text_home_show_contact" model="disha.site.text">
             <field name="key">home.show.contact</field>
@@ -1050,7 +1158,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">yes</field>
             <field name="default_value">yes</field>
-            <field name="sequence">1150</field>
+            <field name="sequence">1270</field>
         </record>
         <record id="text_about_formation_title" model="disha.site.text">
             <field name="key">about.formation.title</field>
@@ -1059,7 +1167,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Our formation</field>
             <field name="default_value">Our formation</field>
-            <field name="sequence">1160</field>
+            <field name="sequence">1280</field>
         </record>
         <record id="text_about_formation_text" model="disha.site.text">
             <field name="key">about.formation.text</field>
@@ -1068,7 +1176,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">text</field>
             <field name="value">DISHA was formed to enhance holistic alignment between India and Saudi Arabia. It was officially inaugurated on 23 June 2021, with Padma Shri Awardee Smt. Nouf Al Marwaai, founder of the Arab Yoga Foundation and President of the Saudi Yoga Committee, launching the organisation. Shri Y. Sabir, Deputy Consul General of India, Jeddah, attended as Chief Guest. DISHA's Regional Committees were announced on 27 October 2021 at its first National Conference.</field>
             <field name="default_value">DISHA was formed to enhance holistic alignment between India and Saudi Arabia. It was officially inaugurated on 23 June 2021, with Padma Shri Awardee Smt. Nouf Al Marwaai, founder of the Arab Yoga Foundation and President of the Saudi Yoga Committee, launching the organisation. Shri Y. Sabir, Deputy Consul General of India, Jeddah, attended as Chief Guest. DISHA's Regional Committees were announced on 27 October 2021 at its first National Conference.</field>
-            <field name="sequence">1170</field>
+            <field name="sequence">1290</field>
         </record>
         <record id="text_about_vision_title" model="disha.site.text">
             <field name="key">about.vision.title</field>
@@ -1077,7 +1185,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Our vision</field>
             <field name="default_value">Our vision</field>
-            <field name="sequence">1180</field>
+            <field name="sequence">1300</field>
         </record>
         <record id="text_about_vision_text" model="disha.site.text">
             <field name="key">about.vision.text</field>
@@ -1086,7 +1194,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">text</field>
             <field name="value">Be part of cultural enrichment combined with social service to create a loving community.</field>
             <field name="default_value">Be part of cultural enrichment combined with social service to create a loving community.</field>
-            <field name="sequence">1190</field>
+            <field name="sequence">1310</field>
         </record>
         <record id="text_about_mission_title" model="disha.site.text">
             <field name="key">about.mission.title</field>
@@ -1095,7 +1203,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Our mission</field>
             <field name="default_value">Our mission</field>
-            <field name="sequence">1200</field>
+            <field name="sequence">1320</field>
         </record>
         <record id="text_about_mission_text" model="disha.site.text">
             <field name="key">about.mission.text</field>
@@ -1104,7 +1212,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">text</field>
             <field name="value">To work for cultural enrichment along with social services for citizens and residents of Saudi Arabia by facilitating social, cultural, art, language, academic exchanges and trade between Saudi Arabia and India.</field>
             <field name="default_value">To work for cultural enrichment along with social services for citizens and residents of Saudi Arabia by facilitating social, cultural, art, language, academic exchanges and trade between Saudi Arabia and India.</field>
-            <field name="sequence">1210</field>
+            <field name="sequence">1330</field>
         </record>
         <record id="text_about_goals_title" model="disha.site.text">
             <field name="key">about.goals.title</field>
@@ -1113,7 +1221,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">What we focus on</field>
             <field name="default_value">What we focus on</field>
-            <field name="sequence">1220</field>
+            <field name="sequence">1340</field>
         </record>
         <record id="text_about_forums_title" model="disha.site.text">
             <field name="key">about.forums.title</field>
@@ -1122,7 +1230,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Our structure</field>
             <field name="default_value">Our structure</field>
-            <field name="sequence">1230</field>
+            <field name="sequence">1350</field>
         </record>
         <record id="text_about_forums_intro" model="disha.site.text">
             <field name="key">about.forums.intro</field>
@@ -1131,7 +1239,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">A National Committee for KSA, three Provincial Committees and unit councils in twelve cities.</field>
             <field name="default_value">A National Committee for KSA, three Provincial Committees and unit councils in twelve cities.</field>
-            <field name="sequence">1240</field>
+            <field name="sequence">1360</field>
         </record>
         <record id="text_about_team_title" model="disha.site.text">
             <field name="key">about.team.title</field>
@@ -1140,7 +1248,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Key office bearers</field>
             <field name="default_value">Key office bearers</field>
-            <field name="sequence">1250</field>
+            <field name="sequence">1370</field>
         </record>
         <record id="text_about_team_intro" model="disha.site.text">
             <field name="key">about.team.intro</field>
@@ -1149,7 +1257,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">The National Committee and advisors guiding DISHA.</field>
             <field name="default_value">The National Committee and advisors guiding DISHA.</field>
-            <field name="sequence">1260</field>
+            <field name="sequence">1380</field>
         </record>
         <record id="text_about_support_title" model="disha.site.text">
             <field name="key">about.support.title</field>
@@ -1158,7 +1266,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">What our members do</field>
             <field name="default_value">What our members do</field>
-            <field name="sequence">1270</field>
+            <field name="sequence">1390</field>
         </record>
         <record id="text_indians_title" model="disha.site.text">
             <field name="key">indians.title</field>
@@ -1167,7 +1275,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Indians in KSA</field>
             <field name="default_value">Indians in KSA</field>
-            <field name="sequence">1280</field>
+            <field name="sequence">1400</field>
         </record>
         <record id="text_indians_intro" model="disha.site.text">
             <field name="key">indians.intro</field>
@@ -1176,7 +1284,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Information and support for Indian residents across Saudi Arabia.</field>
             <field name="default_value">Information and support for Indian residents across Saudi Arabia.</field>
-            <field name="sequence">1290</field>
+            <field name="sequence">1410</field>
         </record>
         <record id="text_indians_helps_title" model="disha.site.text">
             <field name="key">indians.helps.title</field>
@@ -1185,7 +1293,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">How DISHA helps</field>
             <field name="default_value">How DISHA helps</field>
-            <field name="sequence">1300</field>
+            <field name="sequence">1420</field>
         </record>
         <record id="text_indians_faq_title" model="disha.site.text">
             <field name="key">indians.faq.title</field>
@@ -1194,7 +1302,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Frequently asked questions</field>
             <field name="default_value">Frequently asked questions</field>
-            <field name="sequence">1310</field>
+            <field name="sequence">1430</field>
         </record>
         <record id="text_indians_faq_note" model="disha.site.text">
             <field name="key">indians.faq.note</field>
@@ -1203,7 +1311,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">text</field>
             <field name="value">This is general guidance. Always confirm requirements on the official Indian Embassy or Saudi government websites.</field>
             <field name="default_value">This is general guidance. Always confirm requirements on the official Indian Embassy or Saudi government websites.</field>
-            <field name="sequence">1320</field>
+            <field name="sequence">1440</field>
         </record>
         <record id="text_seva_title" model="disha.site.text">
             <field name="key">seva.title</field>
@@ -1212,7 +1320,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Our Activities</field>
             <field name="default_value">Our Activities</field>
-            <field name="sequence">1330</field>
+            <field name="sequence">1450</field>
         </record>
         <record id="text_seva_intro" model="disha.site.text">
             <field name="key">seva.intro</field>
@@ -1221,7 +1329,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Cultural enrichment and community service: what DISHA and its unit councils do across Saudi Arabia.</field>
             <field name="default_value">Cultural enrichment and community service: what DISHA and its unit councils do across Saudi Arabia.</field>
-            <field name="sequence">1340</field>
+            <field name="sequence">1460</field>
         </record>
         <record id="text_seva_gallery_title" model="disha.site.text">
             <field name="key">seva.gallery.title</field>
@@ -1230,7 +1338,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Gallery</field>
             <field name="default_value">Gallery</field>
-            <field name="sequence">1350</field>
+            <field name="sequence">1470</field>
         </record>
         <record id="text_seva_gallery_intro" model="disha.site.text">
             <field name="key">seva.gallery.intro</field>
@@ -1239,7 +1347,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Snapshots of DISHA programmes across the Kingdom.</field>
             <field name="default_value">Snapshots of DISHA programmes across the Kingdom.</field>
-            <field name="sequence">1360</field>
+            <field name="sequence">1480</field>
         </record>
         <record id="text_seva_gallery_link" model="disha.site.text">
             <field name="key">seva.gallery.link</field>
@@ -1248,7 +1356,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">View full gallery</field>
             <field name="default_value">View full gallery</field>
-            <field name="sequence">1370</field>
+            <field name="sequence">1490</field>
         </record>
         <record id="text_gallery_title" model="disha.site.text">
             <field name="key">gallery.title</field>
@@ -1257,7 +1365,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Photo Gallery</field>
             <field name="default_value">Photo Gallery</field>
-            <field name="sequence">1380</field>
+            <field name="sequence">1500</field>
         </record>
         <record id="text_gallery_intro" model="disha.site.text">
             <field name="key">gallery.intro</field>
@@ -1266,7 +1374,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Snapshots of yoga meets, cultural programmes and community service across Saudi Arabia.</field>
             <field name="default_value">Snapshots of yoga meets, cultural programmes and community service across Saudi Arabia.</field>
-            <field name="sequence">1390</field>
+            <field name="sequence">1510</field>
         </record>
         <record id="text_gallery_cta" model="disha.site.text">
             <field name="key">gallery.cta</field>
@@ -1275,7 +1383,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Be part of the next moment.</field>
             <field name="default_value">Be part of the next moment.</field>
-            <field name="sequence">1400</field>
+            <field name="sequence">1520</field>
         </record>
         <record id="text_collab_title" model="disha.site.text">
             <field name="key">collab.title</field>
@@ -1284,7 +1392,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Partners &amp; Collaborations</field>
             <field name="default_value">Partners &amp; Collaborations</field>
-            <field name="sequence">1410</field>
+            <field name="sequence">1530</field>
         </record>
         <record id="text_collab_intro" model="disha.site.text">
             <field name="key">collab.intro</field>
@@ -1293,7 +1401,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">DISHA works with embassies, cultural bodies and community organisations.</field>
             <field name="default_value">DISHA works with embassies, cultural bodies and community organisations.</field>
-            <field name="sequence">1420</field>
+            <field name="sequence">1540</field>
         </record>
         <record id="text_collab_enquiry_title" model="disha.site.text">
             <field name="key">collab.enquiry.title</field>
@@ -1302,7 +1410,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Partnership enquiries</field>
             <field name="default_value">Partnership enquiries</field>
-            <field name="sequence">1430</field>
+            <field name="sequence">1550</field>
         </record>
         <record id="text_collab_enquiry_text" model="disha.site.text">
             <field name="key">collab.enquiry.text</field>
@@ -1311,7 +1419,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Tell us about your organisation and how you would like to collaborate.</field>
             <field name="default_value">Tell us about your organisation and how you would like to collaborate.</field>
-            <field name="sequence">1440</field>
+            <field name="sequence">1560</field>
         </record>
         <record id="text_collab_enquiry_button" model="disha.site.text">
             <field name="key">collab.enquiry.button</field>
@@ -1320,7 +1428,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Email</field>
             <field name="default_value">Email</field>
-            <field name="sequence">1450</field>
+            <field name="sequence">1570</field>
         </record>
         <record id="text_reports_title" model="disha.site.text">
             <field name="key">reports.title</field>
@@ -1329,7 +1437,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Programmes &amp; Reports</field>
             <field name="default_value">Programmes &amp; Reports</field>
-            <field name="sequence">1460</field>
+            <field name="sequence">1580</field>
         </record>
         <record id="text_reports_intro" model="disha.site.text">
             <field name="key">reports.intro</field>
@@ -1338,7 +1446,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">A look at what DISHA volunteers and supporters have achieved together.</field>
             <field name="default_value">A look at what DISHA volunteers and supporters have achieved together.</field>
-            <field name="sequence">1470</field>
+            <field name="sequence">1590</field>
         </record>
         <record id="text_reports_download" model="disha.site.text">
             <field name="key">reports.download</field>
@@ -1347,7 +1455,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Download report</field>
             <field name="default_value">Download report</field>
-            <field name="sequence">1480</field>
+            <field name="sequence">1600</field>
         </record>
         <record id="text_contact_title" model="disha.site.text">
             <field name="key">contact.title</field>
@@ -1356,7 +1464,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Contact Us</field>
             <field name="default_value">Contact Us</field>
-            <field name="sequence">1490</field>
+            <field name="sequence">1610</field>
         </record>
         <record id="text_contact_intro" model="disha.site.text">
             <field name="key">contact.intro</field>
@@ -1365,7 +1473,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">We'd love to hear from you.</field>
             <field name="default_value">We'd love to hear from you.</field>
-            <field name="sequence">1500</field>
+            <field name="sequence">1620</field>
         </record>
         <record id="text_contact_email_label" model="disha.site.text">
             <field name="key">contact.email_label</field>
@@ -1374,7 +1482,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Email</field>
             <field name="default_value">Email</field>
-            <field name="sequence">1510</field>
+            <field name="sequence">1630</field>
         </record>
         <record id="text_contact_address_label" model="disha.site.text">
             <field name="key">contact.address_label</field>
@@ -1383,7 +1491,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Address</field>
             <field name="default_value">Address</field>
-            <field name="sequence">1520</field>
+            <field name="sequence">1640</field>
         </record>
         <record id="text_contact_hours_label" model="disha.site.text">
             <field name="key">contact.hours_label</field>
@@ -1392,7 +1500,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Office hours</field>
             <field name="default_value">Office hours</field>
-            <field name="sequence">1530</field>
+            <field name="sequence">1650</field>
         </record>
         <record id="text_contact_cta" model="disha.site.text">
             <field name="key">contact.cta</field>
@@ -1401,7 +1509,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Want to help? Join DISHA and support the Indo-Saudi community.</field>
             <field name="default_value">Want to help? Join DISHA and support the Indo-Saudi community.</field>
-            <field name="sequence">1540</field>
+            <field name="sequence">1660</field>
         </record>
         <record id="text_join_eyebrow" model="disha.site.text">
             <field name="key">join.eyebrow</field>
@@ -1410,7 +1518,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Membership Application</field>
             <field name="default_value">Membership Application</field>
-            <field name="sequence">1550</field>
+            <field name="sequence">1670</field>
         </record>
         <record id="text_join_title" model="disha.site.text">
             <field name="key">join.title</field>
@@ -1419,7 +1527,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Apply for DISHA membership</field>
             <field name="default_value">Apply for DISHA membership</field>
-            <field name="sequence">1560</field>
+            <field name="sequence">1680</field>
         </record>
         <record id="text_join_intro" model="disha.site.text">
             <field name="key">join.intro</field>
@@ -1428,7 +1536,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">text</field>
             <field name="value">For Indian nationals residing in the Kingdom of Saudi Arabia. Fill in the same details as the DISHA paper form; your digital ID card is emailed once approved.</field>
             <field name="default_value">For Indian nationals residing in the Kingdom of Saudi Arabia. Fill in the same details as the DISHA paper form; your digital ID card is emailed once approved.</field>
-            <field name="sequence">1570</field>
+            <field name="sequence">1690</field>
         </record>
         <record id="text_join_time" model="disha.site.text">
             <field name="key">join.time</field>
@@ -1437,7 +1545,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">About 5 minutes</field>
             <field name="default_value">About 5 minutes</field>
-            <field name="sequence">1580</field>
+            <field name="sequence">1700</field>
         </record>
         <record id="text_join_sections" model="disha.site.text">
             <field name="key">join.sections</field>
@@ -1446,7 +1554,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">4 short sections</field>
             <field name="default_value">4 short sections</field>
-            <field name="sequence">1590</field>
+            <field name="sequence">1710</field>
         </record>
         <record id="text_join_next_title" model="disha.site.text">
             <field name="key">join.next.title</field>
@@ -1455,7 +1563,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">What happens next</field>
             <field name="default_value">What happens next</field>
-            <field name="sequence">1600</field>
+            <field name="sequence">1720</field>
         </record>
         <record id="text_join_help_title" model="disha.site.text">
             <field name="key">join.help.title</field>
@@ -1464,7 +1572,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Questions?</field>
             <field name="default_value">Questions?</field>
-            <field name="sequence">1610</field>
+            <field name="sequence">1730</field>
         </record>
         <record id="text_join_help_text" model="disha.site.text">
             <field name="key">join.help.text</field>
@@ -1473,7 +1581,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">text</field>
             <field name="value">Write to us and we will help you choose between General and Associate membership.</field>
             <field name="default_value">Write to us and we will help you choose between General and Associate membership.</field>
-            <field name="sequence">1620</field>
+            <field name="sequence">1740</field>
         </record>
         <record id="text_support_eyebrow" model="disha.site.text">
             <field name="key">support.eyebrow</field>
@@ -1482,7 +1590,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">DISHA Support</field>
             <field name="default_value">DISHA Support</field>
-            <field name="sequence">1630</field>
+            <field name="sequence">1750</field>
         </record>
         <record id="text_support_title" model="disha.site.text">
             <field name="key">support.title</field>
@@ -1491,7 +1599,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Get help with visa, iqama and other issues</field>
             <field name="default_value">Get help with visa, iqama and other issues</field>
-            <field name="sequence">1640</field>
+            <field name="sequence">1760</field>
         </record>
         <record id="text_support_intro" model="disha.site.text">
             <field name="key">support.intro</field>
@@ -1500,7 +1608,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">text</field>
             <field name="value">Tell us what you need. You will get a private tracking token to follow your request and talk to our team.</field>
             <field name="default_value">Tell us what you need. You will get a private tracking token to follow your request and talk to our team.</field>
-            <field name="sequence">1650</field>
+            <field name="sequence">1770</field>
         </record>
         <record id="text_support_next_title" model="disha.site.text">
             <field name="key">support.next.title</field>
@@ -1509,7 +1617,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">How it works</field>
             <field name="default_value">How it works</field>
-            <field name="sequence">1660</field>
+            <field name="sequence">1780</field>
         </record>
         <record id="text_support_track_title" model="disha.site.text">
             <field name="key">support.track.title</field>
@@ -1518,7 +1626,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Already have a token?</field>
             <field name="default_value">Already have a token?</field>
-            <field name="sequence">1670</field>
+            <field name="sequence">1790</field>
         </record>
         <record id="text_support_track_text" model="disha.site.text">
             <field name="key">support.track.text</field>
@@ -1527,7 +1635,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">text</field>
             <field name="value">Check the status of your request and read replies from our team.</field>
             <field name="default_value">Check the status of your request and read replies from our team.</field>
-            <field name="sequence">1680</field>
+            <field name="sequence">1800</field>
         </record>
         <record id="text_support_track_button" model="disha.site.text">
             <field name="key">support.track.button</field>
@@ -1536,7 +1644,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Track my request</field>
             <field name="default_value">Track my request</field>
-            <field name="sequence">1690</field>
+            <field name="sequence">1810</field>
         </record>
         <record id="text_track_title" model="disha.site.text">
             <field name="key">track.title</field>
@@ -1545,7 +1653,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Track your support request</field>
             <field name="default_value">Track your support request</field>
-            <field name="sequence">1700</field>
+            <field name="sequence">1820</field>
         </record>
         <record id="text_track_intro" model="disha.site.text">
             <field name="key">track.intro</field>
@@ -1554,7 +1662,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">text</field>
             <field name="value">Enter the token you received when you submitted your request.</field>
             <field name="default_value">Enter the token you received when you submitted your request.</field>
-            <field name="sequence">1710</field>
+            <field name="sequence">1830</field>
         </record>
         <record id="text_track_new" model="disha.site.text">
             <field name="key">track.new</field>
@@ -1563,7 +1671,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Need to raise a new request?</field>
             <field name="default_value">Need to raise a new request?</field>
-            <field name="sequence">1720</field>
+            <field name="sequence">1840</field>
         </record>
         <record id="text_privacy_title" model="disha.site.text">
             <field name="key">privacy.title</field>
@@ -1572,7 +1680,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">Privacy Policy</field>
             <field name="default_value">Privacy Policy</field>
-            <field name="sequence">1730</field>
+            <field name="sequence">1850</field>
         </record>
         <record id="text_privacy_intro" model="disha.site.text">
             <field name="key">privacy.intro</field>
@@ -1581,7 +1689,7 @@ Saudi Arabia is catching global attention with its rapid growth and infrastructu
             <field name="kind">line</field>
             <field name="value">How DISHA handles membership and support information.</field>
             <field name="default_value">How DISHA handles membership and support information.</field>
-            <field name="sequence">1740</field>
+            <field name="sequence">1860</field>
         </record>
         <record id="text_privacy_body" model="disha.site.text">
             <field name="key">privacy.body</field>
@@ -1636,7 +1744,7 @@ You may ask to see, correct or delete your information, or withdraw your consent
 
 ## Contact
 Questions about this policy: {email}.</field>
-            <field name="sequence">1750</field>
+            <field name="sequence">1870</field>
         </record>
         <record id="text_terms_title" model="disha.site.text">
             <field name="key">terms.title</field>
@@ -1645,7 +1753,7 @@ Questions about this policy: {email}.</field>
             <field name="kind">line</field>
             <field name="value">Terms &amp; Conditions</field>
             <field name="default_value">Terms &amp; Conditions</field>
-            <field name="sequence">1760</field>
+            <field name="sequence">1880</field>
         </record>
         <record id="text_terms_intro" model="disha.site.text">
             <field name="key">terms.intro</field>
@@ -1654,7 +1762,7 @@ Questions about this policy: {email}.</field>
             <field name="kind">line</field>
             <field name="value">Terms for using this website and applying for membership.</field>
             <field name="default_value">Terms for using this website and applying for membership.</field>
-            <field name="sequence">1770</field>
+            <field name="sequence">1890</field>
         </record>
         <record id="text_terms_body" model="disha.site.text">
             <field name="key">terms.body</field>
@@ -1689,7 +1797,7 @@ We may update these terms from time to time. Continued use of the site means you
 
 ## Contact
 Questions: {email}.</field>
-            <field name="sequence">1780</field>
+            <field name="sequence">1900</field>
         </record>
         <record id="item_hero_checks_1" model="disha.site.item">
             <field name="collection">hero_checks</field>

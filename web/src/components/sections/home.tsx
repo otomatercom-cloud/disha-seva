@@ -1,3 +1,4 @@
+import { safeHref, isExternal } from "@/lib/link";
 import { ArrowRight, Check, Mail, MapPin, Users } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -58,11 +59,15 @@ export async function Hero() {
           </h1>
           <p className="anim-up delay-2 mt-6 max-w-[540px] text-lg leading-relaxed text-slate-200 sm:text-xl">{c.t("home.hero.intro")}</p>
           <div className="anim-up delay-3 mt-9 flex flex-wrap gap-3.5">
-            <Link href="/membership" className="btn-lift inline-flex items-center gap-2.5 rounded-full bg-saffron-600 px-8 py-4 text-base font-bold text-white hover:bg-saffron-700">
+            <Link href={safeHref(c.t("home.hero.cta1.link"), "/membership")} className="btn-lift inline-flex items-center gap-2.5 rounded-full bg-saffron-600 px-8 py-4 text-base font-bold text-white hover:bg-saffron-700">
               {c.t("home.hero.cta1")} <ArrowRight className="size-[18px]" aria-hidden />
             </Link>
-            <Link href="/seva-activities" className="btn-lift inline-flex items-center rounded-full bg-white px-8 py-4 text-base font-bold text-navy-900">{c.t("home.hero.cta2")}</Link>
-            <Link href="/about" className="btn-lift inline-flex items-center rounded-full border-2 border-white px-8 py-[14px] text-base font-bold text-white hover:bg-white hover:text-navy-900">{c.t("home.hero.cta3")}</Link>
+            <Link href={safeHref(c.t("home.hero.cta2.link"), "/seva-activities")} className="btn-lift inline-flex items-center rounded-full bg-white px-8 py-4 text-base font-bold text-navy-900">{c.t("home.hero.cta2")}</Link>
+            <Link href={safeHref(c.t("home.hero.cta3.link"), "/about")} className="btn-lift inline-flex items-center rounded-full border-2 border-white px-8 py-[14px] text-base font-bold text-white hover:bg-white hover:text-navy-900">{c.t("home.hero.cta3")}</Link>
+            {c.items("hero_buttons").filter((b) => b.title).map((b, i) => (
+              <Link key={i} href={safeHref(b.text, "/")} {...(isExternal(safeHref(b.text, "/")) ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                className={"btn-lift inline-flex items-center rounded-full px-8 py-4 text-base font-bold " + (b.category === "primary" ? "bg-saffron-600 text-white hover:bg-saffron-700" : b.category === "light" ? "bg-white text-navy-900" : "border-2 border-white py-[14px] text-white hover:bg-white hover:text-navy-900")}>{b.title}</Link>
+            ))}
           </div>
           <ul className="anim-up delay-4 mt-10 flex flex-wrap gap-x-7 gap-y-2 text-sm font-medium text-slate-200">
             {c.items("hero_checks").map((t) => (

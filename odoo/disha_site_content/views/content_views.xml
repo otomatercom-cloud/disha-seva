@@ -85,7 +85,7 @@
                             <field name="text"/>
                             <field name="year" invisible="collection != 'gallery'"/>
                             <field name="category" invisible="collection != 'gallery'" placeholder="Yoga, Cultural, Blood Donation..."/>
-                            <field name="icon" invisible="collection in ('gallery','services','goals','member_tags','hero_checks','faq','collab_cards','reports','steps','helps')"/>
+                            <field name="icon" invisible="collection in ('gallery','services','goals','member_tags','hero_checks','faq','collab_cards','reports','steps','helps','hero_buttons')"/>
                             <field name="sequence"/>
                             <field name="published"/>
                         </group>

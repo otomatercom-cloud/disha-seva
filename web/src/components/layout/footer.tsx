@@ -2,6 +2,7 @@ import { Mail, MapPin } from "lucide-react";
 import Link from "next/link";
 import { JoinButton } from "@/components/ui/button";
 import { getContent } from "@/lib/content";
+import { safeHref } from "@/lib/link";
 import { NAV, SUPPORT_LINK } from "./site-nav";
 
 export async function Footer() {
@@ -20,10 +21,10 @@ export async function Footer() {
           <p className="font-display relative pb-3 text-xl font-semibold text-white after:absolute after:bottom-0 after:left-0 after:h-[3px] after:w-10 after:bg-saffron-500">{c.t("footer.explore")}</p>
           <ul className="mt-4 grid grid-cols-2 gap-2 text-sm">
             {NAV.filter((n) => n.key === "nav.home" || c.t(`navshow.${n.key.split(".")[1]}`).trim().toLowerCase() !== "no").map((item) => (
-              <li key={item.href}><Link href={item.href} className="hover:text-saffron-500">{c.t(item.key)}</Link></li>
+              <li key={item.href}><Link href={safeHref(c.t(item.key + ".link"), item.href)} className="hover:text-saffron-500">{c.t(item.key)}</Link></li>
             ))}
             <li><Link href="/membership" className="hover:text-saffron-500">{c.t("footer.join")}</Link></li>
-            <li><Link href={SUPPORT_LINK.href} className="hover:text-saffron-500">{c.t(SUPPORT_LINK.key)}</Link></li>
+            <li><Link href={safeHref(c.t(SUPPORT_LINK.key + ".link"), SUPPORT_LINK.href)} className="hover:text-saffron-500">{c.t(SUPPORT_LINK.key)}</Link></li>
             <li><Link href="/support/track" className="hover:text-saffron-500">{c.t("footer.support")}</Link></li>
           </ul>
         </nav>

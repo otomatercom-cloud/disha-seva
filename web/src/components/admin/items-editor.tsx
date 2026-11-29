@@ -5,7 +5,7 @@ import { api, btnDanger, btnGhost, btnPrimary, errText, field, fileToB64 } from 
 
 export type Item = { id: number; collection: string; title: string; text: string; icon: string; year: number; category: string; sequence: number; published: boolean; image: string; file: string; file_name: string };
 export type Meta = { collections: [string, string][]; icons: [string, string][] };
-const NO_ICON = ["gallery", "services", "goals", "member_tags", "hero_checks", "faq", "collab_cards", "reports", "steps", "helps"];
+const NO_ICON = ["gallery", "services", "goals", "member_tags", "hero_checks", "faq", "collab_cards", "reports", "steps", "helps", "hero_buttons"];
 const SLIDES = 6; // keep equal to the slice() in components/sections/home.tsx
 const THIS_YEAR = new Date().getFullYear();
 
@@ -37,7 +37,13 @@ export function Card({ it, meta, onChange, flash }: { it: Item; meta: Meta; onCh
       )}
       <label className="text-xs font-semibold text-slate-600">{gallery ? "Caption (also the screen-reader text)" : "Title"}
         <input value={d.title} onChange={(e) => setD({ ...d, title: e.target.value })} className={field + " mt-1"} /></label>
-      {!gallery && <label className="text-xs font-semibold text-slate-600">Text
+      {it.collection === "hero_buttons" ? <>
+        <label className="text-xs font-semibold text-slate-600">Link (/page or https://…)
+          <input value={d.text} onChange={(e) => setD({ ...d, text: e.target.value })} className={field + " mt-1"} placeholder="/membership" /></label>
+        <label className="text-xs font-semibold text-slate-600">Button style
+          <select value={d.category || "outline"} onChange={(e) => setD({ ...d, category: e.target.value })} className={field + " mt-1 w-40"}>
+            <option value="primary">Orange (filled)</option><option value="light">White</option><option value="outline">Outline</option></select></label>
+      </> : !gallery && <label className="text-xs font-semibold text-slate-600">Text
         <textarea value={d.text} rows={3} onChange={(e) => setD({ ...d, text: e.target.value })} className={field + " mt-1"} /></label>}
       <div className="flex flex-wrap gap-3">
         {gallery && <>

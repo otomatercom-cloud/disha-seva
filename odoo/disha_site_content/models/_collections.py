@@ -5,6 +5,10 @@ COLLECTIONS = [
         "Home: hero tick list"
     ],
     [
+        "hero_buttons",
+        "Home: extra hero buttons (title = label, text = link, category = style)"
+    ],
+    [
         "hero_cards",
         "Home: hero floating cards"
     ],

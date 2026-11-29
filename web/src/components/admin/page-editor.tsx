@@ -13,7 +13,7 @@ export const PAGE_URLS: Record<string, string> = {
 };
 /** Which card/list collections appear on which page (edited in the "Cards & lists" panel). */
 export const PAGE_COLLECTIONS: Record<string, string[]> = {
-  Home: ["hero_checks", "hero_cards", "services", "goals", "pillars", "impact", "member_tags"],
+  Home: ["hero_buttons", "hero_checks", "hero_cards", "services", "goals", "pillars", "impact", "member_tags"],
   About: ["stats", "goals", "forums", "team", "support"], Activities: ["activities"], "Indians in KSA": ["helps", "faq"],
   Partners: ["collab_cards"], Reports: ["reports"], "Membership page": ["steps"], Support: ["support_steps"], Gallery: ["gallery"],
 };
